@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<vbox xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"
+      xmlns:html="http://www.w3.org/1999/xhtml">
+  <groupbox>
+    <caption label="TiddlyWiki Connection Settings"/>
+    <grid>
+      <columns>
+        <column/>
+        <column flex="1"/>
+      </columns>
+      <rows>
+        <row align="center">
+          <label value="TiddlyWiki Host:"/>
+          <textbox id="tw-zotero-host" 
+                   preference="pref-tw-zotero-host"
+                   placeholder="localhost:8080"/>
+        </row>
+        <row align="center">
+          <label value=""/>
+          <description>
+            Enter the host and port where your TiddlyWiki server is running.
+            Examples: localhost:8080, tiddlywiki.example.com
+          </description>
+        </row>
+      </rows>
+    </grid>
+  </groupbox>
+  
+  <groupbox>
+    <caption label="Column Settings"/>
+    <checkbox id="tw-zotero-show-column" 
+              preference="pref-tw-zotero-show-column"
+              label="Show TiddlyWiki column in item list"/>
+    <description>
+      The TiddlyWiki column shows an icon for items that have a corresponding tiddler in TiddlyWiki.
+      Click the icon to open the tiddler.
+    </description>
+  </groupbox>
+  
+  <!-- Preferences -->
+  <preferences>
+    <preference id="pref-tw-zotero-host" 
+                name="extensions.tw-zotero.host" 
+                type="string" 
+                default="localhost:8080"/>
+    <preference id="pref-tw-zotero-show-column" 
+                name="extensions.tw-zotero.showColumn" 
+                type="bool" 
+                default="true"/>
+  </preferences>
+</vbox>

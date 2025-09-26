@@ -1,0 +1,3 @@
+REM Start Zotero with development profile but without debugger (faster startup)
+echo Starting Zotero development profile (no debugger)...
+"C:\Program Files\Zotero\zotero.exe" -profile "%~dp0dev-profile" -ZoteroDebugText
